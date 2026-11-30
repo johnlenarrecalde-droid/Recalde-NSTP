@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My NSTP Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d1c;
+    color: #f7f3ff;
+    line-height: 1.7;
+}
+
+header {
+    background: #19142a;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #8064c8;
+}
+
+.logo {
+    color: #c4b5fd;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd6fe;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 70px 8%;
+    scroll-margin-top: 80px;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.home h1 span {
+    color: #a78bfa;
+}
+
+.home p {
+    max-width: 650px;
+    color: #c7bddc;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a78bfa;
+    color: #171027;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 25px;
+    width: fit-content;
+}
+
+.btn:hover {
+    background: #c4b5fd;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: #c4b5fd;
+}
+
+.section-title p {
+    color: #c7bddc;
+}
+
+.modules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #211a38;
+    border: 1px solid #8064c8;
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    background: #30234d;
+    border-color: #c4b5fd;
+    box-shadow: 0 10px 25px #0004;
+}
+
+.number {
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.card p {
+    color: #c7bddc;
+    font-size: 14px;
+}
+
+.reflection {
+    background: #19142a;
+    border: 1px solid #8064c877;
+    border-left: 4px solid #a78bfa;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    scroll-margin-top: 90px;
+}
+
+.reflection h3 {
+    color: #c4b5fd;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.reflection p {
+    color: #ddd6ee;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.module-label {
+    background: #a78bfa;
+    color: #171027;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.back {
+    display: inline-block;
+    color: #c4b5fd;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.back:hover {
+    color: white;
+}
+
+.about {
+    background: #211a38;
+    padding: 30px;
+    border: 1px solid #8064c8;
+    border-radius: 15px;
+}
+
+.about p {
+    color: #ddd6ee;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #19142a;
+    color: #c7bddc;
+    margin-top: 40px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NSTP PORTFOLIO</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#modules">Modules</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+
+    <h1>
+        My Learning Journey<br>
+        <span>Through NSTP</span>
+    </h1>
+
+    <p>
+        Welcome to my NSTP Portfolio! This website contains
+        my personal reflections, learnings, and realizations
+        from the 10 modules of the National Service Training
+        Program. Each module represents a lesson that helped
+        me understand the importance of responsibility,
+        citizenship, and community service.
+    </p>
+
+    <a href="#modules" class="btn">
+        Explore My Modules →
+    </a>
+
+</section>
+
+<section id="modules">
+
+    <div class="section-title">
+        <h2>My NSTP Modules</h2>
+        <p>Select a module to read my personal reflection.</p>
+    </div>
+
+    <div class="modules">
+
+        <a href="#module1" class="card">
+            <span class="number">MODULE 01</span>
+            <h3>Introduction to NSTP</h3>
+            <p>Understanding the purpose and importance of NSTP.</p>
+        </a>
+
+        <a href="#module2" class="card">
+            <span class="number">MODULE 02</span>
+            <h3>Nationalism and Citizenship Training</h3>
+            <p>Learning about rights, responsibilities, and Filipino values.</p>
+        </a>
+
+        <a href="#module3" class="card">
+            <span class="number">MODULE 03</span>
+            <h3>Drug and Substance Abuse Prevention and Control</h3>
+            <p>Understanding the effects and prevention of drug abuse.</p>
+        </a>
+
+        <a href="#module4" class="card">
+            <span class="number">MODULE 04</span>
+            <h3>Disaster Awareness and Preparedness Management</h3>
+            <p>Learning how to prepare for different disasters.</p>
+        </a>
+
+        <a href="#module5" class="card">
+            <span class="number">MODULE 05</span>
+            <h3>Environmental Awareness and Protection</h3>
+            <p>Protecting the environment and natural resources.</p>
+        </a>
+
+        <a href="#module6" class="card">
+            <span class="number">MODULE 06</span>
+            <h3>National Security</h3>
+            <p>Understanding national security and human security.</p>
+        </a>
+
+        <a href="#module7" class="card">
+            <span class="number">MODULE 07</span>
+            <h3>Volunteerism</h3>
+            <p>Understanding the importance of helping others.</p>
+        </a>
+
+        <a href="#module8" class="card">
+            <span class="number">MODULE 08</span>
+            <h3>Peace Education</h3>
+            <p>Promoting human rights, equality, and peace.</p>
+        </a>
+
+        <a href="#module9" class="card">
+            <span class="number">MODULE 09</span>
+            <h3>Gender and Development</h3>
+            <p>Understanding gender equality and inclusivity.</p>
+        </a>
+
+        <a href="#module10" class="card">
+            <span class="number">MODULE 10</span>
+            <h3>Introduction to Community-Based Engagement</h3>
+            <p>Understanding communities and their different needs.</p>
+        </a>
+
+    </div>
+</section>
+
+<section id="reflections">
+
+    <div class="section-title">
+        <h2>My Reflections</h2>
+        <p>My personal learnings and realizations from each module.</p>
+    </div>
+
+    <div class="reflection" id="module1">
+        <span class="module-label">MODULE 01</span>
+        <h3>Introduction to NSTP</h3>
+
+        <p>
+            After studying this module, I learned that NSTP
+            is not just a school requirement but also a program
+            that helps students become responsible citizens.
+            I learned about its history, legal foundations,
+            and the three components: CWTS, LTS, and ROTC.
+        </p>
+
+        <p>
+            I realized that as a student, I also have a role
+            in helping my community and contributing to our
+            country. Simple actions like volunteering,
+            respecting others, and helping people can already
+            make a positive difference.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    <div class="reflection" id="module2">
+        <span class="module-label">MODULE 02</span>
+        <h3>Nationalism and Citizenship Training</h3>
+
+        <p>
+            In this module, I learned about the importance
+            of being a responsible Filipino citizen. I
+            understood that we have rights that must be
+            respected, but we also have duties and
+            responsibilities toward our country and other people.
+        </p>
+
+        <p>
+            I also learned about Filipino core values,
+            leadership, and responsible participation in
+            elections. I realized that loving our country
+            is not only about saying that we are proud
+            Filipinos, but also about showing respect,
+            honesty, and responsibility through our actions.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    <div class="reflection" id="module3">
+        <span class="module-label">MODULE 03</span>
+        <h3>Drug and Substance Abuse Prevention and Control</h3>
+
+        <p>
+            This module helped me understand the nature
+            of drugs and substance abuse. I learned that
+            drug abuse can negatively affect a person's
+            physical health, mental well-being, family,
+            and future. I also learned about the importance
+            of Republic Act No. 9165, which focuses on
+            the prevention and control of dangerous drugs.
+        </p>
+
+        <p>
+            I realized that having enough knowledge about
+            drugs is important so we can make responsible
+            decisions and avoid harmful situations. As a
+            student, I should also encourage awareness and
+            support a healthy and safe community.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    <div class="reflection" id="module4">
+        <span class="module-label">MODULE 04</span>
+        <h3>Disaster Awareness and Preparedness Management</h3>
+
+        <p>
+            After studying this module, I realized how
+            important it is to be prepared for disasters
+            because they can happen anytime. I learned
+            about different hazards and the importance
+            of having an emergency plan, knowing evacuation
+            routes, and preparing emergency supplies.
+        </p>
+
+        <p>
+            This lesson reminded me that preparation
+            should not only be done when a disaster is
+            already happening. We should always stay
+            alert, follow safety instructions, and help
+            our family and community during emergencies.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    
+    <div class="reflection" id="module5">
+        <span class="module-label">MODULE 05</span>
+        <h3>Environmental Awareness and Protection</h3>
+
+        <p>
+            In this module, I learned that taking care
+            of the environment is everyone's responsibility.
+            Environmental problems can affect our health,
+            natural resources, and the future of the next
+            generation. I understood the importance of
+            environmental education and sustainable practices.
+        </p>
+
+        <p>
+            I realized that protecting nature does not
+            always require big actions. Proper waste
+            disposal, recycling, conserving resources,
+            and keeping our surroundings clean are
+            simple ways to help. I should practice
+            these habits in my everyday life.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    <div class="reflection" id="module6">
+        <span class="module-label">MODULE 06</span>
+        <h3>National Security</h3>
+
+        <p>
+            In this module, I learned that national
+            security is not only about protecting the
+            country from external threats. It also
+            includes the safety, rights, welfare, and
+            development of every Filipino. I also
+            learned about human security and the
+            seven elements of national security.
+        </p>
+
+        <p>
+            I realized that keeping our country safe
+            is not only the responsibility of the
+            government but also of its citizens.
+            As an NSTP student, I can contribute
+            through responsible citizenship,
+            disaster preparedness, environmental
+            protection, volunteerism, and promoting
+            peace in my community.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    
+    <div class="reflection" id="module7">
+        <span class="module-label">MODULE 07</span>
+        <h3>Volunteerism</h3>
+
+        <p>
+            This module taught me that volunteerism
+            means giving our time, skills, and effort
+            to help other people without expecting
+            money in return. I learned that volunteers
+            play an important role in community
+            development and nation-building.
+        </p>
+
+        <p>
+            I realized that helping others does not
+            require being rich or having many resources.
+            Even simple acts of kindness and sharing
+            what we can offer are already meaningful.
+            I want to become more willing to participate
+            in activities that can benefit other people.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    
+    <div class="reflection" id="module8">
+        <span class="module-label">MODULE 08</span>
+        <h3>Peace Education</h3>
+
+        <p>
+            In this module, I learned about the
+            Universal Declaration of Human Rights
+            and its importance in protecting the
+            dignity and freedom of every person.
+            I understood that everyone deserves
+            equal treatment, respect, and justice
+            regardless of their background.
+        </p>
+
+        <p>
+            I realized that peace is not just the
+            absence of war or conflict. It also
+            means respecting others, accepting
+            differences, and treating everyone fairly.
+            I can promote peace through my words,
+            actions, and the way I interact with
+            other people every day.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    
+    <div class="reflection" id="module9">
+        <span class="module-label">MODULE 09</span>
+        <h3>Gender and Development</h3>
+
+        <p>
+            Through this module, I learned the
+            importance of gender equality, fairness,
+            and inclusivity. I understood that
+            everyone deserves equal opportunities,
+            rights, and respect regardless of sex
+            or gender. I also learned about gender
+            stereotypes and how they can affect
+            people's opportunities.
+        </p>
+
+        <p>
+            I also gained awareness about HIV,
+            AIDS, and other sexually transmitted
+            diseases, including the importance
+            of accurate information and avoiding
+            discrimination. I realized that we
+            should respect everyone and never
+            judge people based on their identity
+            or health condition.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+    
+    <div class="reflection" id="module10">
+        <span class="module-label">MODULE 10</span>
+        <h3>Introduction to Community-Based Engagement</h3>
+
+        <p>
+            In this module, I learned that a community
+            is made up of people who share connections,
+            experiences, interests, and responsibilities.
+            I also understood that every community
+            has different situations, problems, and
+            needs, especially when it comes to poverty
+            and access to basic services.
+        </p>
+
+        <p>
+            I realized that before helping a community,
+            we should first understand the people
+            living there and their actual situations.
+            We should not assume that every community
+            needs the same kind of help. As an NSTP
+            student, I should be willing to listen,
+            observe, cooperate, and take part in
+            meaningful community activities.
+        </p>
+
+        <a href="#modules" class="back">← Back to Modules</a>
+    </div>
+
+</section>
+
+
+<section id="about">
+
+    <div class="section-title">
+        <h2>About My Portfolio</h2>
+        <p>A collection of my NSTP learning experiences.</p>
+    </div>
+
+    <div class="about">
+        <p><strong>Student Name:</strong>John lenar M Recalde</p>
+        <p><strong>Course & Section:</strong> 1st year BSIT 1A</p>
+        <p><strong>Subject:</strong> National Service Training Program</p>
+
+        <p>
+            This portfolio showcases my personal reflections
+            and the important lessons I gained throughout
+            the 10 NSTP modules. It represents my learning
+            journey in understanding citizenship,
+            responsibility, volunteerism, and community service.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 My NSTP Portfolio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
